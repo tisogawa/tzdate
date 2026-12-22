@@ -115,6 +115,6 @@ Tests use Symfony Console's `CommandTester` for integration testing:
 
 ## PHP Version
 
-Minimum requirement is PHP 8.4 (`require.php` in `composer.json`, README, and the CI matrix 8.4–8.5).
+Minimum requirement is PHP 8.4 (`require.php` in `composer.json`, README, and the CI matrix 8.4–8.6).
 `composer.json` sets `config.platform.php` to `8.4.99` so that `composer.lock` (committed) stays installable on every supported PHP version; the `.99` patch level keeps `roave/security-advisories` from rejecting the platform itself.
 Uses modern PHP features: strict types, typed properties, constructor property promotion.
